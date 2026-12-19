@@ -1,0 +1,7 @@
+# Generated reports, local model exports and private data are not source.
+output/
+models/
+.ai-work/
+__pycache__/
+*.py[cod]
+.pytest_cache/
